@@ -1,0 +1,9 @@
+{
+  "name": "banupriya-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes http-server . -p 3000 -c-1 -g",
+    "css": "npx --yes tailwindcss@3.4.16 -i css/tailwind.src.css -o css/tailwind.css --content \"./*.html,./js/site.js,./js/projects.js\" --minify"
+  }
+}

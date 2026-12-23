@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Project | Banupriya Krishnan</title>
+  <meta name="description" content="Case study of a project by Banupriya Krishnan.">
+  <meta name="theme-color" content="#070707">
+  <script>try{document.documentElement.dataset.neon=sessionStorage.getItem('neon')||'multi'}catch{}</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070707'/%3E%3Cpath d='M10 7v18M10 7h7a4 4 0 0 1 0 9h-7M10 16h8a4.500 4.500 0 0 1 0 9h-8' stroke='%23ff008a' stroke-width='3.500' fill='none'/%3E%3C/svg%3E">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/threejs-components@0.0.19/build/cursors/tubes1.min.js">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <script defer src="js/icons.js"></script>
+  <link rel="prefetch" href="work.html">
+</head>
+<body class="inner">
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="tubes" aria-hidden="true"><canvas id="tubes"></canvas></div>
+  <div class="grain"></div>
+  <div class="scrim"></div>
+
+  <header class="nav">
+    <a class="logo" href="index.html#home" aria-label="Banupriya, home">BANUPRIYA<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="link" href="work.html">Projects</a>
+      <a class="link" href="index.html#about">About</a>
+      <a class="link" href="contact.html">Contact</a>
+    </nav>
+    <div class="flex gap-1">
+      <button class="icon-btn" data-open="search" aria-label="Search"><iconify-icon icon="lucide:search" aria-hidden="true"></iconify-icon></button>
+      <button class="icon-btn" data-open="menu" aria-label="Menu"><iconify-icon icon="lucide:menu" aria-hidden="true"></iconify-icon></button>
+    </div>
+  </header>
+
+  <main id="main"><div id="project"></div></main>
+
+  <footer class="border-t border-white/15 bg-[#070707]">
+    <div class="max-w-6xl mx-auto px-5 md:px-12 py-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 text-sm">
+      <p class="muted">© 2026 Banupriya Krishnan, Chennai</p>
+      <p class="flex flex-wrap gap-6"><a class="link" href="https://www.instagram.com/banupriyakriz/">Instagram</a><a class="link" href="https://wa.me/918056862946?text=Hi%20Banupriya,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect!">WhatsApp</a></p>
+      <button class="neon-btn" data-next-neon><span class="neon-dot"></span><span>Change color</span><span class="neon-name">Multicolor</span></button>
+    </div>
+  </footer>
+
+  <dialog id="menu" aria-label="Menu">
+    <div class="flex justify-end"><button class="icon-btn" data-close aria-label="Close menu"><iconify-icon icon="lucide:x" aria-hidden="true"></iconify-icon></button></div>
+    <nav aria-label="All pages">
+      <a class="menu-link" href="index.html#home">Home</a>
+      <a class="menu-link" href="work.html">Projects</a>
+      <a class="menu-link" href="index.html#about">About</a>
+      <a class="menu-link" href="contact.html">Contact</a>
+    </nav>
+  </dialog>
+
+  <dialog id="thanks" aria-labelledby="thanks-title">
+    <span class="thanks-icon"><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon></span>
+    <h2 id="thanks-title" class="text-3xl mb-3">Thank you!</h2>
+    <p class="mb-3">Thank you for reaching out to me. I’m happy to hear from you and will reply as soon as I can.</p>
+    <p id="thanks-next" class="muted mb-6"></p>
+    <p class="thanks-sign">Banupriya</p>
+    <button class="btn btn-main" data-close>Done</button>
+  </dialog>
+
+  <dialog id="search" aria-label="Search">
+    <div class="flex items-end gap-3 mb-4">
+      <div class="field grow"><label for="search-input">Search projects and skills</label><input class="input" id="search-input" type="search" autocomplete="off" autofocus></div>
+      <button class="icon-btn" data-close aria-label="Close search"><iconify-icon icon="lucide:x" aria-hidden="true"></iconify-icon></button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+
+  <script src="js/projects.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Banupriya Krishnan | Full-Stack Developer</title>
+  <meta name="description" content="Portfolio of Banupriya Krishnan, a full-stack developer in Chennai working with Python, SQL, Flask and web technologies.">
+  <meta name="theme-color" content="#070707">
+  <script>try{document.documentElement.dataset.neon=sessionStorage.getItem('neon')||'multi'}catch{}</script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070707'/%3E%3Cpath d='M10 7v18M10 7h7a4 4 0 0 1 0 9h-7M10 16h8a4.500 4.500 0 0 1 0 9h-8' stroke='%23ff008a' stroke-width='3.500' fill='none'/%3E%3C/svg%3E">
+  <link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/threejs-components@0.0.19/build/cursors/tubes1.min.js">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <script defer src="js/icons.js"></script>
+  <link rel="prefetch" href="work.html">
+  <link rel="prefetch" href="contact.html">
+</head>
+<body class="home">
+  <a class="skip" href="#home">Skip to content</a>
+  <div class="tubes" aria-hidden="true"><canvas id="tubes"></canvas></div>
+  <div class="grain"></div>
+  <div class="scrim"></div>
+
+  <noscript><style>.opening{display:none}.opening~.hero-inner{opacity:1!important}body .solid,body footer{display:block!important}</style></noscript>
+  <div class="stage"><span id="home"></span><div class="hero">
+  <div class="opening">
+    <div class="opening-title">
+      <p class="opening-name">Banupriya Krishnan</p>
+      <p class="opening-role">Website Developer</p>
+      <button class="btn btn-main" id="enter">Tap to open<iconify-icon icon="lucide:arrow-right" aria-hidden="true"></iconify-icon></button>
+    </div>
+    <div class="opening-foot">
+      <p>Move your cursor to play with the neon</p>
+      <button class="neon-btn" data-next-neon><span class="neon-dot"></span><span>Change color</span><span class="neon-name">Multicolor</span></button>
+    </div>
+  </div>
+  <div class="hero-inner">
+  <header class="nav">
+    <a class="logo" href="index.html#home" aria-label="Banupriya, home">BANUPRIYA<span>.</span></a>
+    <nav class="nav-links" aria-label="Main">
+      <a class="link" href="work.html">Projects</a>
+      <a class="link" href="index.html#about">About</a>
+      <a class="link" href="contact.html">Contact</a>
+    </nav>
+    <div class="flex gap-1">
+      <button class="icon-btn" data-open="search" aria-label="Search"><iconify-icon icon="lucide:search" aria-hidden="true"></iconify-icon></button>
+      <button class="icon-btn" data-open="menu" aria-label="Menu"><iconify-icon icon="lucide:menu" aria-hidden="true"></iconify-icon></button>
+    </div>
+  </header>
+  <main id="main" tabindex="-1" class="grow grid place-content-center justify-items-center text-center gap-7 px-5 py-10">
+    <h1 class="hero-title"><span class="line">Full-Stack</span> <span class="line">Developer</span></h1>
+    <p class="hero-copy text-lg md:text-2xl max-w-2xl">I build dynamic websites and database-driven applications with Python, Flask and MySQL.</p>
+    <div class="flex flex-wrap justify-center gap-4"><button class="btn btn-main" data-projects="show" aria-controls="project-list" aria-expanded="false"><iconify-icon icon="lucide:layers" aria-hidden="true"></iconify-icon>Projects</button><a class="btn btn-ghost" href="contact.html">Contact Me</a></div>
+  </main>
+  <div class="hero-foot">
+    <p>Chennai, Tamil Nadu</p>
+    <a class="scroll-cue" href="#projects">Scroll<iconify-icon icon="lucide:chevron-down" aria-hidden="true"></iconify-icon></a>
+    <div class="justify-self-end"><button class="neon-btn" data-next-neon><span class="neon-dot"></span><span>Change color</span><span class="neon-name">Multicolor</span></button></div>
+  </div>
+  </div>
+  </div></div>
+
+  <div class="solid">
+    <section id="projects" class="max-w-6xl mx-auto px-5 md:px-12 py-20 md:py-28">
+      <div class="neon-frame flex flex-wrap items-center justify-between gap-6 mb-12"><div><h2 class="text-4xl md:text-6xl mb-3">Projects</h2><p class="muted text-lg">Six business websites and six applications.</p></div><button class="btn btn-main" data-projects="toggle" aria-controls="project-list" aria-expanded="false">Show Projects</button></div>
+      <div id="project-list" hidden><div class="grid md:grid-cols-2 gap-x-8 gap-y-12"><a class="shot" href="project.html?p=reva"><span class="shot-frame"><img src="assets/projects/reva.jpg" alt="Home page of the Reva Jewellery website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">Reva Jewellery</strong><span class="muted text-right">Jewelry store website</span></span></a><a class="shot" href="project.html?p=brown"><span class="shot-frame"><img src="assets/projects/brown.jpg" alt="Home page of the Brown Boy Ice Cream website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">Brown Boy Ice Cream</strong><span class="muted text-right">Ice cream brand website</span></span></a><a class="shot" href="project.html?p=arooran"><span class="shot-frame"><img src="assets/projects/arooran.jpg" alt="Home page of the Arooran Bakery website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">Arooran Bakery</strong><span class="muted text-right">Bakery website</span></span></a><a class="shot" href="project.html?p=biren"><span class="shot-frame"><img src="assets/projects/biren.jpg" alt="Home page of the BK Coffee website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">BK Coffee</strong><span class="muted text-right">Coffee roaster website</span></span></a><a class="shot" href="project.html?p=upgrade"><span class="shot-frame"><img src="assets/projects/upgrade.jpg" alt="Home page of the Raise Eagle Interiors website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">Raise Eagle Interiors</strong><span class="muted text-right">Interior design website</span></span></a><a class="shot" href="project.html?p=aaral"><span class="shot-frame"><img src="assets/projects/aaral.jpg" alt="Home page of the Aaral Mobiles website" width="960" height="600" loading="lazy"></span><span class="flex items-baseline justify-between gap-4 mt-4"><strong class="text-xl">Aaral Mobiles</strong><span class="muted text-right">Mobile shop website</span></span></a></div><p class="text-center mt-12"><a class="btn btn-ghost" href="work.html">See All 12 Projects</a></p></div>
+    </section>
+    <section id="about" class="max-w-6xl mx-auto px-5 md:px-12 pb-20 md:pb-28 grid md:grid-cols-[1fr_2fr] gap-6 md:gap-16 scroll-mt-16">
+      <h2 class="text-4xl md:text-5xl">About me</h2>
+      <div><p class="text-xl md:text-2xl leading-relaxed mb-6">I’m Banupriya, a full-stack developer in Chennai. I build dynamic websites and database-driven applications with Python, Flask and MySQL.</p>
+        <p class="muted text-lg leading-relaxed">I came to code from physics, so I enjoy understanding how things work, then building websites that work well for the people using them.</p>
+        <p class="native"><iconify-icon icon="lucide:map-pin" aria-hidden="true"></iconify-icon><span><span class="muted">Native place</span><br><strong>Neelapadi, Nagapattinam district</strong></span></p></div>
+    </section>
+    <section id="education" class="max-w-6xl mx-auto px-5 md:px-12 pb-20 md:pb-28 grid md:grid-cols-2 gap-5 scroll-mt-16">
+      <div class="glow-card" style="--accent:#ff5cb3"><h2 class="text-3xl md:text-4xl mb-8">Education</h2><ol class="timeline"><li><h3 class="text-xl mb-1">M.Sc. Physics</h3><p class="mb-1">EGS Pillay Arts &amp; Science College, Nagapattinam</p><p class="muted">Bharathidasan University, 2022 – 2024. 82%, distinction.</p></li><li><h3 class="text-xl mb-1">B.Sc. Physics</h3><p class="mb-1">EGS Pillay Arts &amp; Science College, Nagapattinam</p><p class="muted">Bharathidasan University, 2019 – 2022. 80%, distinction.</p></li></ol></div><div class="glow-card" style="--accent:#22c8ff"><h2 class="text-3xl md:text-4xl mb-8">Courses</h2><ol class="timeline"><li><h3 class="text-xl mb-1">Python Full Stack Development</h3><p class="mb-1">QSpiders Software Training Institute, Chennai</p><p class="muted">Python, Flask, MySQL, HTML5, CSS3 and JavaScript.</p></li><li><h3 class="text-xl mb-1">Website Development</h3><p class="mb-1">Global Info Edge</p><p class="muted">Trained by Chandan Kumar.<br><a class="trainer" href="https://globalinfoedge.in/about/chandan-kumar" target="_blank" rel="noopener">globalinfoedge.in/about/<wbr>chandan-kumar</a></p></li></ol></div>
+    </section>
+    <section id="skills" class="max-w-6xl mx-auto px-5 md:px-12 pb-20 md:pb-28 scroll-mt-16">
+      <h2 class="text-4xl md:text-5xl mb-10">Skills</h2>
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5"><div class="glow-card" style="--accent:#ff008a"><h3 class="text-xl mb-6">Backend and database</h3><ul class="grid gap-4"><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#ffd43b"><iconify-icon icon="simple-icons:python" aria-hidden="true"></iconify-icon></span>Python</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#7fe3d4"><iconify-icon icon="simple-icons:flask" aria-hidden="true"></iconify-icon></span>Flask</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#44d59b"><iconify-icon icon="simple-icons:django" aria-hidden="true"></iconify-icon></span>Django</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#83cd29"><iconify-icon icon="simple-icons:nodedotjs" aria-hidden="true"></iconify-icon></span>Node.js</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#4db5ff"><iconify-icon icon="lucide:database" aria-hidden="true"></iconify-icon></span>SQL and MySQL</li></ul></div><div class="glow-card" style="--accent:#fe8a2e"><h3 class="text-xl mb-6">Frontend</h3><ul class="grid gap-4"><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#ff6a3d"><iconify-icon icon="simple-icons:html5" aria-hidden="true"></iconify-icon></span>HTML5</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#4d9dff"><iconify-icon icon="simple-icons:css3" aria-hidden="true"></iconify-icon></span>CSS3</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#f7df1e"><iconify-icon icon="simple-icons:javascript" aria-hidden="true"></iconify-icon></span>JavaScript</li></ul></div><div class="glow-card" style="--accent:#53f07a"><h3 class="text-xl mb-6">Data analytics</h3><ul class="grid gap-4"><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#6fb4ff"><iconify-icon icon="simple-icons:numpy" aria-hidden="true"></iconify-icon></span>NumPy</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#ff5cb3"><iconify-icon icon="simple-icons:pandas" aria-hidden="true"></iconify-icon></span>Pandas</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#ffa94d"><iconify-icon icon="lucide:chart-line" aria-hidden="true"></iconify-icon></span>Matplotlib and Seaborn</li></ul></div><div class="glow-card" style="--accent:#22c8ff"><h3 class="text-xl mb-6">Tools</h3><ul class="grid gap-4"><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#3fb0ff"><iconify-icon icon="lucide:code" aria-hidden="true"></iconify-icon></span>VS Code</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#4dffa6"><iconify-icon icon="simple-icons:pycharm" aria-hidden="true"></iconify-icon></span>PyCharm</li><li class="flex items-center gap-3"><span class="text-2xl flex" style="color:#ffb84d"><iconify-icon icon="lucide:server" aria-hidden="true"></iconify-icon></span>MySQL Workbench</li></ul></div></div>
+    </section>
+    <section class="closing"><div class="max-w-6xl mx-auto px-5 md:px-12 py-24 md:py-36 grid justify-items-center text-center gap-9"><h2 class="text-5xl md:text-8xl">Let’s work together.</h2><a class="btn btn-main" href="contact.html">Contact Me</a></div></section>
+  </div>
+
+  <footer class="border-t border-white/15 bg-[#070707]">
+    <div class="max-w-6xl mx-auto px-5 md:px-12 py-8 flex flex-wrap items-center justify-between gap-x-8 gap-y-4 text-sm">
+      <p class="muted">© 2026 Banupriya Krishnan, Chennai</p>
+      <p class="flex flex-wrap gap-6"><a class="link" href="https://www.instagram.com/banupriyakriz/">Instagram</a><a class="link" href="https://wa.me/918056862946?text=Hi%20Banupriya,%20I%20saw%20your%20portfolio%20and%20would%20like%20to%20connect!">WhatsApp</a></p>
+      <button class="neon-btn" data-next-neon><span class="neon-dot"></span><span>Change color</span><span class="neon-name">Multicolor</span></button>
+    </div>
+  </footer>
+
+  <dialog id="menu" aria-label="Menu">
+    <div class="flex justify-end"><button class="icon-btn" data-close aria-label="Close menu"><iconify-icon icon="lucide:x" aria-hidden="true"></iconify-icon></button></div>
+    <nav aria-label="All pages">
+      <a class="menu-link" href="index.html#home">Home</a>
+      <a class="menu-link" href="work.html">Projects</a>
+      <a class="menu-link" href="index.html#about">About</a>
+      <a class="menu-link" href="contact.html">Contact</a>
+    </nav>
+  </dialog>
+
+  <dialog id="thanks" aria-labelledby="thanks-title">
+    <span class="thanks-icon"><iconify-icon icon="lucide:check" aria-hidden="true"></iconify-icon></span>
+    <h2 id="thanks-title" class="text-3xl mb-3">Thank you!</h2>
+    <p class="mb-3">Thank you for reaching out to me. I’m happy to hear from you and will reply as soon as I can.</p>
+    <p id="thanks-next" class="muted mb-6"></p>
+    <p class="thanks-sign">Banupriya</p>
+    <button class="btn btn-main" data-close>Done</button>
+  </dialog>
+
+  <dialog id="search" aria-label="Search">
+    <div class="flex items-end gap-3 mb-4">
+      <div class="field grow"><label for="search-input">Search projects and skills</label><input class="input" id="search-input" type="search" autocomplete="off" autofocus></div>
+      <button class="icon-btn" data-close aria-label="Close search"><iconify-icon icon="lucide:x" aria-hidden="true"></iconify-icon></button>
+    </div>
+    <div id="search-results"></div>
+  </dialog>
+
+  <script src="js/projects.js"></script>
+  <script src="js/site.js"></script>
+</body>
+</html>
